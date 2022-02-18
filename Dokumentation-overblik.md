@@ -9,6 +9,6 @@ PowerSystem dokumentationen omfatter
 * ## En masse dok
 * ## God dok
 
-## Dokumentationsdiagram
-![diagram](https://user-images.githubusercontent.com/99339329/154649690-726177b1-1891-4ca1-9f7c-a172f0a67ec6.png)
-m
+## Dokumentationsdiagram:
+
+## [Link til diagram](https://user-images.githubusercontent.com/99339329/154649690-726177b1-1891-4ca1-9f7c-a172f0a67ec6.png)
