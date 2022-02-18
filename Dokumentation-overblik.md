@@ -6,6 +6,8 @@ Link til infratruktur dokumentation (https://github.com/mikael-skj/Power-System-
 * ## Kode
 Dokumentlink:
 [test.docx](https://github.com/mikael-skj/Power-System-dokumentation/files/8095846/test.docx)
+[test.pdf](https://github.com/mikael-skj/Power-System-dokumentation/files/8095881/test.pdf)
+
 * ## Sikkerhed
 * ## Mere dok
 * ## Endnu mere dok
