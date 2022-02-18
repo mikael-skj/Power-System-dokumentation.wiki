@@ -1,6 +1,7 @@
 # Welcome to the Power-System-dokumentation wiki!
 PowerSystem dokumentationen omfatter
-* ## Infrastruktur  (https://github.com/mikael-skj/Power-System-dokumentation/wiki/Infrastruktur)
+* ## Infrastruktur  
+Link til infratruktur dokumentation (https://github.com/mikael-skj/Power-System-dokumentation/wiki/Infrastruktur)
 * ## Drift
 * ## Kode
 * ## Sikkerhed
