@@ -4,6 +4,8 @@ PowerSystem dokumentationen omfatter
 Link til infratruktur dokumentation (https://github.com/mikael-skj/Power-System-dokumentation/wiki/Infrastruktur)
 * ## Drift
 * ## Kode
+Man kan også indsætte et dokument:
+[test.docx](https://github.com/mikael-skj/Power-System-dokumentation/files/8095846/test.docx)
 * ## Sikkerhed
 * ## Mere dok
 * ## Endnu mere dok
